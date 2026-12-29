@@ -1,0 +1,24 @@
+export type Categorie = "vetements" | "chaussures" | "accessoires" | "maison";
+export type Tri = "aucun" | "prix-croissant" | "prix-decroissant" | "nom";
+
+export type Produit = {
+  readonly id: number;
+  nom: string;
+  prix: number; // en francs CFA
+  categorie: Categorie;
+  stock: number;
+};
+
+export type LignePanier = {
+  produit: Produit;
+  quantite: number;
+};
+
+export type ModeLivraison = "retrait" | "domicile";
+
+export type ResumeCommande = {
+  sousTotal: number;
+  fraisLivraison: number;
+  remise: number;
+  totalFinal: number;
+};
